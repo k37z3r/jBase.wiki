@@ -178,9 +178,9 @@ $(document).on('click','div',function(){
 $("div")[0].style.color = "blue";  // set color:blue at first element
 $("div")[1].style.color = "blue";  // set color:blue at second element
 ...
-for (let i=0;i<$("div").length;i++){
-    $("div")[0].style.color = "blue";
-} // set color:blue for all div
+$("div").each(e => {
+    e.style.color = "blue"
+}); // set color:blue for all div
 ```
 
 
