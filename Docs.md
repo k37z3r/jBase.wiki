@@ -173,6 +173,17 @@ $(document).on('click','div',function(){
 ```
 
 
+## how to use standard-js function
+```
+$("div")[0].style.color = "blue";  // set color:blue at first element
+$("div")[1].style.color = "blue";  // set color:blue at second element
+...
+for (let i=0;i<$("div").length;i++){
+    $("div")[0].style.color = "blue";
+} // set color:blue for all div
+```
+
+
 ## use more than one selector and/or event
 ```
 $('#username, #password').on('input, change, blur, focus','div',function(){
