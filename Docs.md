@@ -159,6 +159,25 @@ $("#menuopener').on("click", function(){
 ```
 
 
+## toogleClass()
+```
+$('span').toogleClass('red','blue'); // switches between the red and blue classes
+$('span').toogleClass('red'); // set class red, remove class red
+```
+
+
+## doScroll()
+```
+$("body").doScroll(
+    {
+        top: 0,    // optional / standard 0
+        left: '50px',    // optional / standard 0
+        behavior: 'smooth'    // optional / standard smooth
+    }
+)
+```
+
+
 ## chaining
 ```
 $('span').addClass('red').removeClass('blue');
