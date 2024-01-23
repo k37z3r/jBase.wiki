@@ -9,12 +9,20 @@ one option is to host jBase yourself.
 ```
 
 the other option is to integrate jBase via CDN
+
+via **jsdelivr**
 ```html
 <head>
     <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/k37z3r/jBase@main/jBase.js" defer="defer"></script>
 </head>
 ```
 
+via **Statically**
+```html
+<head>
+    <script type="text/javascript" src="https://cdn.statically.io/gh/k37z3r/jBase/main/jBase.js" defer="defer"></script>
+</head>
+```
 
 
 ## ready()
@@ -126,9 +134,6 @@ $('button').disable(true) //disable button
 ```js
 $('button').disable(false) //enable button
 ```
-```js
-$('button').disable() //get button-status e.g. false
-```
 
 
 ## $.ajax()
@@ -188,9 +193,6 @@ $("body").doScroll(
 ## val()
 ```js
 $('#input_text').val() // get value of <input type=text id=input_text>
-```
-```js
-$('#input_text').val("test") // set value in <input type=text id=input_text> to test
 ```
 
 
