@@ -25,6 +25,41 @@ via **Statically**
 ```
 
 
+## Any selector valid in CSS can be used as a selector in jBase
+**Examples:**
+
+```js
+$("#div") // select Object with id="div"
+```
+
+```js
+$(".div") // select Object with class="div"
+```
+
+```js
+$("div") // select Object with tag <div>
+```
+
+```js
+$(document) // select document
+```
+
+```js
+$(window) // select window
+```
+
+**Chained selectors are also possible:**
+
+```js
+$("div > span.colored") // select Object with tag <span> an class="colored", if this object is inner tag <div>
+```
+
+```js
+$("input[id^=reg][type=text]") // select Object with tag <input> and id is beginning with "reg" and type="text"
+```
+
+and many more possibilities, read: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors
+
 ## ready()
 ```js
 $(document).ready(function(){
@@ -134,6 +169,9 @@ $('button').disable(true) //disable button
 ```js
 $('button').disable(false) //enable button
 ```
+```js
+$('button').disable() //get button-status e.g. false
+```
 
 
 ## $.ajax()
@@ -154,7 +192,7 @@ $.ajax({
 
 ## toggleSlide()
 ```js
-$("#menuopener').on("click", function(){
+$("#menuopener").on("click", function(){
     $("#menu").toggleSlide(
         {
             timer: "fast",  // fast = 200ms / moderate = 500ms / slow = 800ms or set time like: timer: "150ms"
@@ -193,6 +231,26 @@ $("body").doScroll(
 ## val()
 ```js
 $('#input_text').val() // get value of <input type=text id=input_text>
+```
+```js
+$('#input_text').val("test") // set value in <input type=text id=input_text> to test
+```
+
+
+## click()
+```js
+$('#href').click() // simulate click at element with id="href"
+```
+
+
+## focus()
+```js
+$('#href').focus(
+    {
+        scroll: true, // optional / standard true / autoscroll to focused element
+        visible: true  // optional / standard true / force the visible indication
+    }
+) // focus to element
 ```
 
 
